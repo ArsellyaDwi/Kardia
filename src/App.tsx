@@ -347,7 +347,6 @@ export default function App() {
                   : 'border-white/22 bg-[#16304d]/92 text-white hover:bg-[#1d3e62]'
               }`}
             >
-              <MousePointerClick className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">Panah</span>
             </button>
 

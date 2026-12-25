@@ -63,7 +63,6 @@ export function PartInfoCard({
 
       <div className="mt-2.5 flex items-center justify-between gap-2">
         <div className="flex min-w-0 flex-1 items-center gap-2 rounded-[14px] border border-white/14 bg-white/10 px-3 py-2">
-          <Sparkles className="h-3.5 w-3.5 shrink-0 text-sky-200" aria-hidden="true" />
           <div className="min-w-0">
             <span className="block truncate font-sans text-[10px] text-sky-200/80">
               {part.factLabel}

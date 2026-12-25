@@ -250,7 +250,6 @@ export function AtlasDock({
                       : 'border-white/16 bg-white/10 text-sky-100 hover:bg-white/18'
                   }`}
                 >
-                  <MousePointerClick className="h-3.5 w-3.5" />
                   <span>Panah</span>
                 </button>
 
@@ -263,7 +262,6 @@ export function AtlasDock({
                       : 'border-white/16 bg-white/10 text-sky-100 hover:bg-white/18'
                   }`}
                 >
-                  <Activity className="h-3.5 w-3.5" />
                   <span>Aliran</span>
                 </button>
 
