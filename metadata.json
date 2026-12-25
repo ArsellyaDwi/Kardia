@@ -1,0 +1,6 @@
+{
+  "name": "Astralis — Observatorium Kinetik 3D",
+  "description": "Pengalaman web interaktif 3D full Three.js berupa orrery armillary kinetik presisi dengan shader surya, material PBR, pencahayaan studio, dan kontrol eksplorasi halus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

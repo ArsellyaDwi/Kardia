@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", -apple-system, BlinkMacSystemFont, "SF Pro Display", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Poppins", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, "Poppins", monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: #101d2d;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.astralis-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(168, 208, 240, 0.28);
+  outline: none;
+  cursor: pointer;
+  touch-action: pan-x;
+}
+
+.astralis-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #7db8e8;
+  border: 2px solid #0e1a28;
+  box-shadow: 0 0 0 1px rgba(125, 184, 232, 0.55);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.astralis-slider::-webkit-slider-thumb:hover,
+.astralis-slider::-webkit-slider-thumb:active {
+  transform: scale(1.18);
+}
+
+.astralis-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #7db8e8;
+  border: 2px solid #0e1a28;
+  box-shadow: 0 0 0 1px rgba(125, 184, 232, 0.55);
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.astralis-slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px rgba(125, 184, 232, 0.6);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .astralis-motion {
+    transition-duration: 0.01ms !important;
+  }
+}
